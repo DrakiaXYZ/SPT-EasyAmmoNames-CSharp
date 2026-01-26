@@ -601,13 +601,13 @@
             "Description": ""
         },
         "6570254fcfc010a0f5006a22": {
-            "Name": "7.62x51mm Steel Tip box (20 pcs)",
-            "ShortName": "NATO ST",
+            "Name": "7.62x51mm Black Tip box (20 pcs)",
+            "ShortName": "NATO BT",
             "Description": ""
         },
         "5a6086ea4f39f99cd479502f": {
-            "Name": "7.62x51mm Steel Tip",
-            "ShortName": "NATO ST",
+            "Name": "7.62x51mm Black Tip",
+            "ShortName": "NATO BT",
             "Description": ""
         },
         "648984e3f09d032aa9399d53": {
@@ -1825,164 +1825,164 @@
             "ShortName": "6mm BB",
             "Description": "Sometimes I imagine how fun it would be to play airsoft in Tarkov but no one would ever call their hits."
         },
-        "6601546f86889319850bd566": {
-            "Name": "FIXME 20x1mm disk",
-            "ShortName": "Disk",
-            "Description": ""
-        },
         "65702420bfc87b3a34093219": {
-            "Name": "FIXME 12.7x55mm PS12A box (10 pcs)",
-            "ShortName": "PS12A",
+            "Name": "12.7x55mm SP box (10 pcs)",
+            "ShortName": "12.7 SP",
             "Description": ""
         },
         "6570241bcfc010a0f50069f5": {
-            "Name": "FIXME 12.7x55mm PS12 box (10 pcs)",
-            "ShortName": "PS12",
-            "Description": ""
-        },
-        "5656eb674bdc2d35148b457c": {
-            "Name": "FIXME 40mm VOG-25 grenade",
-            "ShortName": "VOG-25",
-            "Description": ""
-        },
-        "5cde8864d7f00c0010373be1": {
-            "Name": "FIXME 12.7x108mm B-32",
-            "ShortName": "B-32",
-            "Description": ""
-        },
-        "5d2f2ab648f03550091993ca": {
-            "Name": "FIXME 12.7x108mm BZT-44M",
-            "ShortName": "BZT-44M",
-            "Description": ""
-        },
-        "5ede4739e0350d05467f73e8": {
-            "Name": "FIXME 40x46mm M406 (HE) grenade",
-            "ShortName": "M406",
-            "Description": ""
-        },
-        "5ede47405b097655935d7d16": {
-            "Name": "FIXME 40x46mm M441 (HE) grenade",
-            "ShortName": "M441",
-            "Description": ""
-        },
-        "5ede474b0c226a66f5402622": {
-            "Name": "FIXME 40x46mm M381 (HE) grenade",
-            "ShortName": "M381",
-            "Description": ""
-        },
-        "5ede475b549eed7c6d5c18fb": {
-            "Name": "FIXME 40x46mm M386 (HE) grenade",
-            "ShortName": "M386",
-            "Description": ""
-        },
-        "5f0c892565703e5c461894e9": {
-            "Name": "FIXME 40x46mm M433 (HEDP) grenade",
-            "ShortName": "M433",
+            "Name": "12.7x55mm FMJ box (10 pcs)",
+            "ShortName": "12.7 FMJ",
             "Description": ""
         },
         "660137d8481cc6907a0c5cda": {
-            "Name": "FIXME 20/70 TSS Armor Piercing Slug",
-            "ShortName": "TSS AP",
-            "Description": ""
+            "Name": "20ga TSS Slug",
+            "ShortName": "20ga AP",
+            "Description": "Phoenix Rising™ 'Tungsten Super Shot' 630gr hybrid 'armor-piercing' slug. In truth it's just a standard lead foster slug with a tungsten ball bearing embedded in the tip. As seen on YouTube."
         },
         "660137ef76c1b56143052be8": {
-            "Name": "FIXME 20/70 Dangerous Game Slug",
-            "ShortName": "DGS",
-            "Description": ""
+            "Name": "20ga DGS Slug",
+            "ShortName": "20ga DGS",
+            "Description": "Ballistic Products™ 398gr 'Dangerous Game Slug' is a lead slug with a unique design. Angled grooves are cut into the side of the projectile to maintain spin whether fired from a rifled barrel or smooth bore for improved accuracy over distance"
         },
         "668fe62ac62660a5d8071446": {
-            "Name": "FIXME .50 AE FMJ",
-            "ShortName": "FMJ",
+            "Name": ".50 AE FMJ",
+            "ShortName": "50AE FMJ",
             "Description": ""
         },
         "66a0d1c87d0d369e270bb9de": {
-            "Name": "FIXME .50 AE JHP",
-            "ShortName": "JHP",
+            "Name": ".50 AE JHP",
+            "ShortName": "50AE JHP",
             "Description": ""
         },
         "66a0d1e0ed648d72fe064d06": {
-            "Name": "FIXME .50 AE Copper Solid",
-            "ShortName": "Copper",
+            "Name": ".50 AE Copper Solid",
+            "ShortName": "50AE CS",
             "Description": ""
         },
         "66a0d1f88486c69fce00fdf6": {
-            "Name": "FIXME .50 AE Hawk JSP",
-            "ShortName": "Hawk JSP",
+            "Name": ".50 AE Hawk JSP",
+            "ShortName": "50AE JSP",
             "Description": ""
         },
         "676009ddb623f3b8ba079419": {
-            "Name": "FIXME .50 AE Copper Solid ammo pack (20 pcs)",
-            "ShortName": "Copper",
+            "Name": ".50 AE Copper Solid box (20 pcs)",
+            "ShortName": "50AE CS",
             "Description": ""
         },
         "676009ed8f1fee08740f9479": {
-            "Name": "FIXME .50 AE FMJ ammo pack (20 pcs)",
-            "ShortName": "FMJ",
+            "Name": ".50 AE FMJ box (20 pcs)",
+            "ShortName": "50AE FMJ",
             "Description": ""
         },
         "676009fe8f1fee08740f947c": {
-            "Name": "FIXME .50 AE JHP ammo pack (20 pcs)",
-            "ShortName": "JHP",
+            "Name": ".50 AE JHP box (20 pcs)",
+            "ShortName": "50AE JHP",
             "Description": ""
         },
         "67600a0e84e242067d0dc4cd": {
-            "Name": "FIXME .50 AE Hawk JSP ammo pack (20 pcs)",
-            "ShortName": "JSP",
+            "Name": ".50 AE Hawk JSP box (20 pcs)",
+            "ShortName": "50AE JSP",
             "Description": ""
         },
         "67600a42b32eb5d23e0eb459": {
-            "Name": "FIXME 6.8x51mm SIG FMJ ammo pack (20 pcs)",
-            "ShortName": "FMJ",
+            "Name": "6.8x51mm SIG FMJ box (20 pcs)",
+            "ShortName": "6.8 FMJ",
             "Description": ""
         },
         "67600a516f01341c9106ab4c": {
-            "Name": "FIXME 6.8x51mm SIG Hybrid ammo pack (20 pcs)",
-            "ShortName": "Hybrid",
+            "Name": "6.8x51mm SIG Hybrid box (20 pcs)",
+            "ShortName": "6.8 HYB",
             "Description": ""
         },
         "676577166d874f6502106a21": {
-            "Name": "FIXME 20/70 Flechette ammo pack (25 pcs)",
-            "ShortName": "Flechette",
+            "Name": "20ga Flechette box (25 pcs)",
+            "ShortName": "20ga FL",
+            "Description": ""
+        },
+        "6601380580e77cfd080e3418": {
+            "Name": "20ga Flechette",
+            "ShortName": "20ga FL",
             "Description": ""
         },
         "67657764c832f8c59c016d45": {
-            "Name": "FIXME 20/70 TSS Armor Piercing Slug ammo pack (25 pcs)",
-            "ShortName": "TSS AP",
+            "Name": "20ga TSS Slug box (25 pcs)",
+            "ShortName": "20ga AP",
             "Description": ""
         },
         "67657773b83469e4f102dc27": {
-            "Name": "FIXME 20/70 Dangerous Game Slug ammo pack (25 pcs)",
-            "ShortName": "DGS",
+            "Name": "20ga DGS Slug box (25 pcs)",
+            "ShortName": "20ga DGS",
             "Description": ""
         },
         "6768c25aa7b238f14a08d3f6": {
-            "Name": "FIXME 7.62x51mm M80A1",
-            "ShortName": "M80A1",
+            "Name": "7.62x51mm Steel Tip",
+            "ShortName": "NATO ST",
             "Description": ""
         },
         "6769b8e3c1a1466c850658a8": {
-            "Name": "FIXME 7.62x51mm M80A1 ammo pack (20 pcs)",
-            "ShortName": "M80A1",
+            "Name": "7.62x51mm Steel Tip box (20 pcs)",
+            "ShortName": "NATO ST",
             "Description": ""
         },
         "67d41936f378a36c4706eeb9": {
-            "Name": "FIXME .50 BMG HP",
-            "ShortName": "HP",
+            "Name": ".50 BMG HP",
+            "ShortName": "BMG HP",
             "Description": ""
         },
         "67dc212493ce32834b0fa446": {
-            "Name": "FIXME .50 BMG M21",
-            "ShortName": "M21",
+            "Name": ".50 BMG M21",
+            "ShortName": "BMG TR",
             "Description": ""
         },
         "67dc255ee3028a8b120efc48": {
-            "Name": "FIXME .50 BMG M33",
-            "ShortName": "M33",
+            "Name": ".50 BMG FMJ",
+            "ShortName": "BMG FMJ",
             "Description": ""
         },
         "67dc2648ba5b79876906a166": {
-            "Name": "FIXME .50 BMG M903 SLAP",
-            "ShortName": "M903",
+            "Name": ".50 BMG SLAP",
+            "ShortName": "BMG SLAP",
+            "Description": ""
+        },
+        "5656eb674bdc2d35148b457c": {
+            "Name": "",
+            "ShortName": "",
+            "Description": ""
+        },
+        "5cde8864d7f00c0010373be1": {
+            "Name": "",
+            "ShortName": "",
+            "Description": ""
+        },
+        "5d2f2ab648f03550091993ca": {
+            "Name": "",
+            "ShortName": "",
+            "Description": ""
+        },
+        "5ede4739e0350d05467f73e8": {
+            "Name": "",
+            "ShortName": "",
+            "Description": ""
+        },
+        "5ede47405b097655935d7d16": {
+            "Name": "",
+            "ShortName": "",
+            "Description": ""
+        },
+        "5ede474b0c226a66f5402622": {
+            "Name": "",
+            "ShortName": "",
+            "Description": ""
+        },
+        "5ede475b549eed7c6d5c18fb": {
+            "Name": "",
+            "ShortName": "",
+            "Description": ""
+        },
+        "5f0c892565703e5c461894e9": {
+            "Name": "",
+            "ShortName": "",
             "Description": ""
         }
     }
