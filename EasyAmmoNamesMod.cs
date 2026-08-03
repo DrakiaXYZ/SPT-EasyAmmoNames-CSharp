@@ -1,8 +1,10 @@
-﻿using SPTarkov.DI.Annotations;
+﻿using SPTarkov.Common.Models.Logging;
+using SPTarkov.DI.Annotations;
 using SPTarkov.Server.Core.DI;
-using SPTarkov.Server.Core.Helpers;
-using SPTarkov.Server.Core.Models.Utils;
-using SPTarkov.Server.Core.Services;
+using SPTarkov.Server.Core.Helpers.Server;
+using SPTarkov.Server.Core.Models.Enums;
+using SPTarkov.Server.Core.Models.Spt.Tables;
+using SPTarkov.Server.Core.Services.Locales;
 using SPTarkov.Server.Core.Utils;
 using System.Reflection;
 
@@ -14,21 +16,22 @@ namespace EasyAmmoNames;
 
 // We want to make sure we load after anything that might be setting custom names
 // as that is our sole purpose. So use a relatively high offset
-[Injectable(TypePriority = OnLoadOrder.PostSptModLoader + 1000)]
+[Injectable(TypePriority = OnLoadOrder.PostLoad + 1000)]
 public class EasyAmmoNamesMod(
 	ISptLogger<EasyAmmoNamesMod> logger,
-	DatabaseService databaseService,
+    LocaleTable localeTable,
+    TemplateTable templateTable,
     LocaleService localeService,
     ModHelper modHelper,
     JsonUtil jsonUtil,
     FileUtil fileUtil) : IOnLoad
 {
-    private const bool DEBUG = false;
+    private const bool DEBUG = true;
 
     private Config? config;
     private readonly string configFolderPath = Path.Join(modHelper.GetAbsolutePathToModFolder(Assembly.GetExecutingAssembly()), "config");
 
-    public async Task OnLoad()
+    public async Task OnLoadAsync(CancellationToken cancellationToken)
 	{
         try
         {
@@ -41,7 +44,7 @@ public class EasyAmmoNamesMod(
         }
 
         // Attach a LazyLoad transformer to all languages, so we overwrite the values for all users
-        foreach (var lazyloadedValue in databaseService.GetLocales().Global.Values)
+        foreach (var lazyloadedValue in localeTable.Global.Values)
         {
             lazyloadedValue.AddTransformer(lazyloadedLocaleData =>
             {
@@ -93,7 +96,7 @@ public class EasyAmmoNamesMod(
         var _locales = localeService.GetLocaleDb("en");
 
         bool updatedConfig = false;
-        foreach (var (itemId, item) in databaseService.GetItems())
+        foreach (var (itemId, item) in templateTable.Items)
         {
             // Only process items with a parent of ammo/ammo_box
             if (item.Type != "Item") continue;
@@ -103,7 +106,7 @@ public class EasyAmmoNamesMod(
             if (config!.Items.ContainsKey(itemId)) continue;
 
             // Don't process items that aren't in the handbook
-            if (databaseService.GetHandbook().Items?.FirstOrDefault(item => item.Id == itemId) == null) continue;
+            if (templateTable.Handbook.Items?.FirstOrDefault(item => item.Id == itemId) == null) continue;
 
             // Don't process shrapnel or signal flares
             if (item.Name!.Contains("shrapnel", StringComparison.InvariantCultureIgnoreCase) || 

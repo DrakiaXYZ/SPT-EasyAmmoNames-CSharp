@@ -1984,6 +1984,11 @@
             "Name": "",
             "ShortName": "",
             "Description": ""
+        },
+        "6601546f86889319850bd566": {
+            "Name": "20x1mm disk",
+            "ShortName": "Disk",
+            "Description": ""
         }
     }
 }
