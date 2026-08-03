@@ -26,7 +26,7 @@ public class EasyAmmoNamesMod(
     JsonUtil jsonUtil,
     FileUtil fileUtil) : IOnLoad
 {
-    private const bool DEBUG = true;
+    private const bool DEBUG = false;
 
     private Config? config;
     private readonly string configFolderPath = Path.Join(modHelper.GetAbsolutePathToModFolder(Assembly.GetExecutingAssembly()), "config");
